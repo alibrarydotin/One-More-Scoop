@@ -11,7 +11,8 @@ export type ViewTab =
   | 'reviews'
   | 'about'
   | 'contact'
-  | 'tracking';
+  | 'tracking'
+  | 'updates';
 
 export interface VariantOption {
   id: string;

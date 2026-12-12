@@ -12,6 +12,7 @@ import { MostLovedView } from './components/MostLovedView';
 import { OffersView, type BulkInquiryPreset } from './components/OffersView';
 import { OrderTrackingView } from './components/OrderTrackingView';
 import { ProductModal } from './components/ProductModal';
+import { StoreUpdatesView } from './components/StoreUpdatesView';
 import { TestimonialsView } from './components/TestimonialsView';
 import {
   CUSTOMER_TESTIMONIALS,
@@ -56,10 +57,43 @@ function MapsWrapper({ children }: { children: ReactNode }) {
   );
 }
 
+const VALID_TABS: ViewTab[] = [
+  'home',
+  'menu',
+  'top-picks',
+  'events',
+  'offers',
+  'reviews',
+  'about',
+  'contact',
+  'tracking',
+  'updates',
+];
+
+function getInitialTabFromUrl(): ViewTab {
+  if (typeof window === 'undefined') return 'home';
+  const paramView = new URLSearchParams(window.location.search).get('view') as ViewTab | null;
+  if (paramView && VALID_TABS.includes(paramView)) return paramView;
+  const hashView = window.location.hash.replace(/^#/, '') as ViewTab;
+  if (hashView && VALID_TABS.includes(hashView)) return hashView;
+  return 'home';
+}
+
 export default function App() {
-  const [activeTab, setActiveTab] = useState<ViewTab>('home');
+  const [activeTab, setActiveTab] = useState<ViewTab>(getInitialTabFromUrl);
   const [selectedCategory, setSelectedCategory] = useState<CategoryId | 'all'>('all');
   const [quotaExceeded, setQuotaExceeded] = useState(false);
+
+  useEffect(() => {
+    const onHashChange = () => {
+      const next = window.location.hash.replace(/^#/, '') as ViewTab;
+      if (next && VALID_TABS.includes(next)) {
+        setActiveTab(next);
+      }
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
 
   useEffect(() => {
     const handleQuota = () => setQuotaExceeded(true);
@@ -109,7 +143,13 @@ export default function App() {
 
   const handleNavigate = (tab: ViewTab) => {
     setActiveTab(tab);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (typeof window !== 'undefined') {
+      const targetHash = `#${tab}`;
+      if (window.location.hash !== targetHash) {
+        window.history.replaceState(null, '', targetHash);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   };
 
   const handleSelectCategoryFromHome = (category: CategoryId) => {
@@ -338,6 +378,10 @@ export default function App() {
             onAdvanceOrderStatus={handleAdvanceOrderStatus}
             onNavigate={handleNavigate}
           />
+        )}
+
+        {activeTab === 'updates' && (
+          <StoreUpdatesView reviews={reviews} onNavigate={handleNavigate} />
         )}
       </main>
 

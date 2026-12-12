@@ -78,6 +78,13 @@ export function Footer({ onNavigate }: FooterProps) {
           >
             Track Your Order
           </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('updates')}
+            className="text-left font-body text-xs text-[#FEB693] hover:underline w-fit"
+          >
+            Updates &amp; Admin Sync Link
+          </button>
         </div>
 
         <div className="flex flex-col gap-2">
