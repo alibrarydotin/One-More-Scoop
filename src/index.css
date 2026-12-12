@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-chocolate: #5C2E14;
+  --color-brand-strawberry: #E86A82;
+  --color-brand-vanilla: #FFF8F0;
+
+  --color-light-primary: #411902;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #5C2E14;
+  --color-light-on-primary-container: #FFE6D8;
+
+  --color-light-secondary: #A5374F;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFD9DD;
+  --color-light-on-secondary-container: #660224;
+
+  --color-light-tertiary: #002A32;
+  --color-light-tertiary-container: #D8F6FF;
+  --color-light-on-tertiary-container: #003640;
+
+  --color-light-surface: #FFF8F0;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F9F3EB;
+  --color-light-surface-container: #F3EDE5;
+  --color-light-surface-container-high: #EDE7DF;
+  --color-light-on-surface: #1D1B17;
+  --color-light-on-surface-variant: #52443D;
+  --color-light-outline-variant: #D7C2B9;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

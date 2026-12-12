@@ -1,0 +1,419 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One More Scoop — A Little More Happiness!</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="73b98121702891b1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-chocolate': '#5C2E14',
+        'brand-strawberry': '#E86A82',
+        'brand-vanilla': '#FFF8F0',
+        'success': '#1E6B43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F4E0',
+        'on-success-container': '#0A3D23',
+        'warning': '#8C5200',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE5C2',
+        'on-warning-container': '#4A2900',
+        'info': '#1D5B79',
+        'on-info': '#FFFFFF',
+        'info-container': '#D6EFFA',
+        'on-info-container': '#0B3247',
+        'light-primary': '#411902',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5C2E14',
+        'light-on-primary-container': '#FFE6D8',
+        'light-secondary': '#A5374F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9DD',
+        'light-on-secondary-container': '#660224',
+        'light-tertiary': '#002A32',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D8F6FF',
+        'light-on-tertiary-container': '#003640',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B17',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D2',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EB',
+        'light-surface-container': '#F3EDE5',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E7E2DA',
+        'light-on-surface': '#1D1B17',
+        'light-surface-variant': '#F4DED5',
+        'light-on-surface-variant': '#52443D',
+        'light-outline': '#85746C',
+        'light-outline-variant': '#D7C2B9',
+        'light-inverse-surface': '#32302B',
+        'light-inverse-on-surface': '#F6F0E8',
+        'light-inverse-primary': '#FEB693',
+        'light-shadow': '#1D1B17',
+        'light-scrim': '#1D1B17',
+        'dark-primary': '#FEB693',
+        'dark-on-primary': '#50240B',
+        'dark-primary-container': '#5C2E14',
+        'dark-on-primary-container': '#FFDBCB',
+        'dark-secondary': '#FFB2BC',
+        'dark-on-secondary': '#660224',
+        'dark-secondary-container': '#88213B',
+        'dark-on-secondary-container': '#FFD9DD',
+        'dark-tertiary': '#9CCFDD',
+        'dark-on-tertiary': '#003640',
+        'dark-tertiary-container': '#00414D',
+        'dark-on-tertiary-container': '#D8F6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130F',
+        'dark-on-background': '#E7E2DA',
+        'dark-surface': '#15130F',
+        'dark-surface-dim': '#15130F',
+        'dark-surface-bright': '#3B3934',
+        'dark-surface-container-lowest': '#100E0A',
+        'dark-surface-container-low': '#1D1B17',
+        'dark-surface-container': '#211F1B',
+        'dark-surface-container-high': '#2C2A25',
+        'dark-surface-container-highest': '#37352F',
+        'dark-on-surface': '#E7E2DA',
+        'dark-surface-variant': '#52443D',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D85',
+        'dark-outline-variant': '#52443D',
+        'dark-inverse-surface': '#E7E2DA',
+        'dark-inverse-on-surface': '#32302B',
+        'dark-inverse-primary': '#875134',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Website Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-xl">
+        <a href="#home" class="flex items-center gap-gutter-md shrink-0">
+          <div class="w-16 h-12 rounded-md bg-light-surface-container-lowest p-1 flex items-center justify-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9IYo4AV8cPe9tZdrabxOK4R4u8JQqCfR0oCidCM6p_pXBfQSvCRsAGV5hmjwTG0PS7T2wiX-EvI6zuO4nun7FSDpUnTG1e_F8XLhtlvHsNgmwPN3Hr15lpmjxsnBvSmrjjnYStvOrrUWUu-K0dy4iHvcI-6HDUsCVndWZJVhCuSl26pkxkdU0Axnjzp0hQ14L4WKEdqJHRsAaAyt7SvK97l5lyaqcHtFTB9EhJ0xx03O9Yf9xWmJVIg" alt="One More Scoop Official Logo" class="w-full h-full object-contain" data-stitch-original-src="5d6d88c41162c238===../../uploads/one-more-scoop-58ed98.png">
+          </div>
+          <div class="hidden sm:block">
+            <span class="font-display text-title-lg text-light-primary block leading-tight">One More Scoop</span>
+            <span class="font-label text-label-sm text-light-secondary">A Little More Happiness!</span>
+          </div>
+        </a>
+
+        <nav aria-label="Website Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#home" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1" data-design-text-token="label-lg">Home</a>
+          <a href="#menu" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Menu</a>
+          <a href="#offers" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Offers</a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="#account" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-md">Account</span>
+          </a>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Cart (<span id="web-cart-count" class="tabular-nums">3</span>)</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-xl py-section">
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6 p-gutter-xl lg:p-12 flex flex-col gap-gutter-lg">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">storefront</span>
+              <span data-design-text-token="label-md">Indiranagar Flagship • Delivery &amp; Pickup</span>
+            </span>
+            <h1 class="font-display text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              A Little More Happiness in Every Scoop.
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Small-batch artisanal ice creams, slow-steeped cold coffees, Belgian waffles, and celebration cakes crafted fresh every morning.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Order Online</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+              <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Menu</span>
+              </button>
+            </div>
+          </div>
+          <div class="lg:col-span-6 h-full min-h-[380px]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrClJjNasRvODRvnpGSPrJYX1ZETSSnyuaX06UwpfF3HOMXh8cl_eug8AXmPU3s7yNESCS4_0eI0gZOFQgFRlJlhSMrkMYsbf2TJXFaToCsyD3scK71uvyYXqIcAbihCbhbM76kv4H5OZEKbbllA_wHay_vsG3mHWBSGsIcCpGwGBs4hWqk-RAyaVKhXSXG1TCEVWpmFIvGdj318Bj27A17E_5fxQuZ8K8cmSNouxSJa3F0ir3wVCYXJspoX" alt="Luxury ice cream sundae, iced cold coffee, and chocolate strawberry cake" class="w-full h-full object-cover" data-stitch-original-src="b442737cf6cdf078===../../images/hero_dessert_spread.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-xl pb-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Curated Dessert Categories</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Customise flavours, toppings, and gift messages on every order.</p>
+          </div>
+          <a href="#menu" class="font-label text-label-lg text-light-secondary hover:underline" data-design-text-token="label-lg">View Full Menu →</a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-lg items-stretch">
+          <a href="#ice-cream" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg border border-light-outline-variant/50 shadow-sm hover:border-light-primary/40 transition-colors duration-state-change flex flex-col gap-gutter-md h-full">
+            <div class="aspect-[4/3] rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFb0YsXt8bKO49c_rry7Agi5aR1aRHWB26O5P9I-4GeWThrsVQCdSXh4HQZUzZkYZ0maokG7oCLDKhoxNlb1ZGhES-9WStVdkkVJt8QNeE9pzRLbT4aUilfIlUVmU2gPsJz2sxHg2uohnIYvbQqCfH9BBFuc1XTrAneAQpDrb5yum8nLiWSgmAhH7Lw5WfJeVV0n5SQroRDWKRp5G3g4SQWLSm-5ybC8pm3GIU9a-8HSVb7SNlz3lK6A" alt="Artisanal Ice Cream" class="w-full h-full object-cover" data-stitch-original-src="9aacd7347b926f90===../../images/ice_cream_truffle.jpg">
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ice Cream</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">18 handcrafted flavours</p>
+            </div>
+          </a>
+
+          <a href="#cold-coffee" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg border border-light-outline-variant/50 shadow-sm hover:border-light-primary/40 transition-colors duration-state-change flex flex-col gap-gutter-md h-full">
+            <div class="aspect-[4/3] rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEMttqjL6jacoCwXULSVlLWRytlvH8ksuVhUIQVDHdfioKnlfZM6FgSbIPwhHjXCa5bxOsKqBEaBsY2OGk04_fE31z4uSZdnDhvt8s9gxby0oNR6MH9Ym1degDvn8kXdsTdGiAveps2xIzi1Z74bP4V78CAbpswx-eam542UdKOzniRXVrUnuBczpxYawLOb3f-XbGHRNW0z6cUWkq9n2M8udi9WnfMDBA9l_iMw2cJzYMAN2KpkpM_K3GpA" alt="Cold Coffee" class="w-full h-full object-cover" data-stitch-original-src="354b92102875fbd6===../../images/cold_coffee_caramel.jpg">
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cold Coffee</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Arabica brews &amp; shakes</p>
+            </div>
+          </a>
+
+          <a href="#cakes" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg border border-light-outline-variant/50 shadow-sm hover:border-light-primary/40 transition-colors duration-state-change flex flex-col gap-gutter-md h-full">
+            <div class="aspect-[4/3] rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4hdoic9ISAcBPv3DYYOyUrigeEpoxWJKRnLCGt3Hu4kMbK-hLO-BoXnPL7zu67htyQHNqUUo9qjrZTTcJgpFJ4kpoUudh4zdPWYPI-VG4rCAUed-jz2mTo7f5AiUR1UpgIycVkWmVJPLvvsicx0d5L2_2RW_vDDn-KmBY7TOy3BM1-4p0x6hkcqySAiLw4veJVsXZdKDCa4Quesqu-m1lMid7C-s3A164vXCUBqutSRyQ4TKq6Z-0oGUVOuwx" alt="Celebration Cakes" class="w-full h-full object-cover" data-stitch-original-src="f3ce423cba96132a===../../images/cake_chocolate_ganache.jpg">
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cakes &amp; Pastries</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Same-day celebration cakes</p>
+            </div>
+          </a>
+
+          <a href="#waffles" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg border border-light-outline-variant/50 shadow-sm hover:border-light-primary/40 transition-colors duration-state-change flex flex-col gap-gutter-md h-full">
+            <div class="aspect-[4/3] rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-m-ORVl3jLGHUFByHBCU7zuZKEF_fLUPcOoPI0wgnn3Gn6aFzU0khrZqWOgcOI2mk0Wvn9SU2l_VVlw96Y6mslAdrnzKsUrgy38GaM9guesSjdZAwcZpqxNg2vnQOJKgxqF0KVzlvSx70xnVEqzqoxbEWDjm_H-gSiI4Drxbh7LrPQD0PGtCuqnSXg52svBOWjWNzzpJkDcuP1HUP6ucDIJDaYIRpWBriVegRUDTN6yDCmCHX6cJmmbIcsutJ" alt="Waffles and Brownies" class="w-full h-full object-cover" data-stitch-original-src="3acd1677b30905e3===../../images/waffle_brownie_sundae.jpg">
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Waffles &amp; Brownies</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Warm sundaes &amp; desserts</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Signature Best Sellers -->
+      <section class="bg-light-surface-container-low py-section border-y border-light-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Signature Best Sellers</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Most ordered treats across our app and flagship café.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Card 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFb0YsXt8bKO49c_rry7Agi5aR1aRHWB26O5P9I-4GeWThrsVQCdSXh4HQZUzZkYZ0maokG7oCLDKhoxNlb1ZGhES-9WStVdkkVJt8QNeE9pzRLbT4aUilfIlUVmU2gPsJz2sxHg2uohnIYvbQqCfH9BBFuc1XTrAneAQpDrb5yum8nLiWSgmAhH7Lw5WfJeVV0n5SQroRDWKRp5G3g4SQWLSm-5ybC8pm3GIU9a-8HSVb7SNlz3lK6A" alt="Belgian Dark Truffle" class="w-full h-full object-cover" data-stitch-original-src="9aacd7347b926f90===../../images/ice_cream_truffle.jpg">
+                </div>
+                <header>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Belgian Dark Truffle</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">70% single-origin cocoa with roasted almond nibs.</p>
+                </header>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/40">
+                <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">₹240</span>
+                <button type="button" onclick="addWebCart()" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEMttqjL6jacoCwXULSVlLWRytlvH8ksuVhUIQVDHdfioKnlfZM6FgSbIPwhHjXCa5bxOsKqBEaBsY2OGk04_fE31z4uSZdnDhvt8s9gxby0oNR6MH9Ym1degDvn8kXdsTdGiAveps2xIzi1Z74bP4V78CAbpswx-eam542UdKOzniRXVrUnuBczpxYawLOb3f-XbGHRNW0z6cUWkq9n2M8udi9WnfMDBA9l_iMw2cJzYMAN2KpkpM_K3GpA" alt="Hazelnut Caramel Cold Coffee" class="w-full h-full object-cover" data-stitch-original-src="354b92102875fbd6===../../images/cold_coffee_caramel.jpg">
+                </div>
+                <header>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Hazelnut Caramel Brew</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Chilled Arabica espresso with salted caramel crema.</p>
+                </header>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/40">
+                <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">₹220</span>
+                <button type="button" onclick="addWebCart()" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-m-ORVl3jLGHUFByHBCU7zuZKEF_fLUPcOoPI0wgnn3Gn6aFzU0khrZqWOgcOI2mk0Wvn9SU2l_VVlw96Y6mslAdrnzKsUrgy38GaM9guesSjdZAwcZpqxNg2vnQOJKgxqF0KVzlvSx70xnVEqzqoxbEWDjm_H-gSiI4Drxbh7LrPQD0PGtCuqnSXg52svBOWjWNzzpJkDcuP1HUP6ucDIJDaYIRpWBriVegRUDTN6yDCmCHX6cJmmbIcsutJ" alt="Warm Waffle Brownie Sundae" class="w-full h-full object-cover" data-stitch-original-src="3acd1677b30905e3===../../images/waffle_brownie_sundae.jpg">
+                </div>
+                <header>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Waffle Brownie Sundae</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crisp Belgian waffle, fudgy brownie &amp; vanilla bean.</p>
+                </header>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/40">
+                <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">₹320</span>
+                <button type="button" onclick="addWebCart()" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4hdoic9ISAcBPv3DYYOyUrigeEpoxWJKRnLCGt3Hu4kMbK-hLO-BoXnPL7zu67htyQHNqUUo9qjrZTTcJgpFJ4kpoUudh4zdPWYPI-VG4rCAUed-jz2mTo7f5AiUR1UpgIycVkWmVJPLvvsicx0d5L2_2RW_vDDn-KmBY7TOy3BM1-4p0x6hkcqySAiLw4veJVsXZdKDCa4Quesqu-m1lMid7C-s3A164vXCUBqutSRyQ4TKq6Z-0oGUVOuwx" alt="Berry Chocolate Ganache Cake" class="w-full h-full object-cover" data-stitch-original-src="f3ce423cba96132a===../../images/cake_chocolate_ganache.jpg">
+                </div>
+                <header>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Berry Ganache Cake</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">500g celebration cake with fresh strawberries.</p>
+                </header>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/40">
+                <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">₹890</span>
+                <button type="button" onclick="addWebCart()" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary py-section">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="w-24 h-16 rounded-md bg-light-surface-container-lowest p-1.5 flex items-center justify-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9IYo4AV8cPe9tZdrabxOK4R4u8JQqCfR0oCidCM6p_pXBfQSvCRsAGV5hmjwTG0PS7T2wiX-EvI6zuO4nun7FSDpUnTG1e_F8XLhtlvHsNgmwPN3Hr15lpmjxsnBvSmrjjnYStvOrrUWUu-K0dy4iHvcI-6HDUsCVndWZJVhCuSl26pkxkdU0Axnjzp0hQ14L4WKEdqJHRsAaAyt7SvK97l5lyaqcHtFTB9EhJ0xx03O9Yf9xWmJVIg" alt="One More Scoop Official Logo" class="w-full h-full object-contain" data-stitch-original-src="5d6d88c41162c238===../../uploads/one-more-scoop-58ed98.png">
+          </div>
+          <p class="font-body text-body-sm text-light-on-primary-container max-w-prose">
+            A Little More Happiness! Crafted fresh daily at our Indiranagar Flagship outlet, with multi-outlet delivery coming soon.
+          </p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary">Quick Links</h3>
+          <a href="#menu" class="font-body text-body-sm text-light-on-primary-container hover:underline">Full Dessert Menu</a>
+          <a href="#offers" class="font-body text-body-sm text-light-on-primary-container hover:underline">Loyalty &amp; Birthday Offers</a>
+          <a href="#tracking" class="font-body text-body-sm text-light-on-primary-container hover:underline">Track Your Order</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary">Flagship Outlet</h3>
+          <p class="font-body text-body-sm text-light-on-primary-container">100 Feet Road, Indiranagar, Bengaluru</p>
+          <p class="font-body text-body-sm text-light-on-primary-container">Daily: 11:00 AM – 11:30 PM</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    let webCart = 3;
+    function addWebCart() {
+      webCart += 1;
+      const el = document.getElementById('web-cart-count');
+      if (el) el.textContent = String(webCart);
+    }
+  </script>
+
+
+</body></html>
